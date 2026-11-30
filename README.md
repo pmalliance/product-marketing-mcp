@@ -1,4 +1,4 @@
-# Product Marketing Alliance Plugin for Claude
+# PMM Sidekick for Claude
 
 Product marketing guidance from [Product Marketing Alliance](https://www.productmarketingalliance.com/)
 (The Alliance), grounded in a curated library of practitioner content: positioning, messaging,
@@ -38,7 +38,7 @@ Available for Claude Desktop and claude.ai.
 2. Click **Add marketplace → Add from a repository** and paste
    `https://github.com/pmalliance/product-marketing-mcp.git`.
 3. Turn on **Sync automatically**, then click **Sync**.
-4. Select **Product Marketing Alliance Plugin** and click **Install**.
+4. Select **PMM Sidekick** and click **Install**.
 5. Click **Manage → Connectors → Connect** and sign in (see below).
 
 
@@ -46,8 +46,7 @@ Available for Claude Desktop and claude.ai.
 
 The connector uses OAuth 2.0 with PKCE. Sign in with either:
 
-- your Alliance **Client ID** and **Client Secret**, from your Alliance account dashboard
-  (see <https://mcp.thealliance.io/docs#credentials>), or
+- your Alliance **Client ID** and **Client Secret**, from your Alliance account dashboard, or
 - **Log in with Google**, if you're a paid member.
 
 The server checks your membership before granting access, and your plan sets your usage
@@ -94,7 +93,6 @@ to or deletion of your data, contact hello@productmarketingalliance.com.
 
 ## Support
 
-- Docs and connection help: <https://mcp.thealliance.io/docs>
 - Help centre: <https://www.productmarketingalliance.com/help-centre/>
 - Email: hello@productmarketingalliance.com
 - Issues with the plugin itself: open an issue on this repo.

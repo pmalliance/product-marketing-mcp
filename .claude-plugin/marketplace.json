@@ -9,7 +9,7 @@
   "plugins": [
     {
       "name": "pma-product-marketing-mcp",
-      "displayName": "Product Marketing Alliance Plugin",
+      "displayName": "PMM Sidekick",
       "source": "./plugin",
       "description": "Expert-backed product marketing guidance: positioning, messaging, differentiation, pricing, launches, GTM, ICP and sales enablement — grounded in The Alliance's curated practitioner library.",
       "category": "productivity",
@@ -21,7 +21,7 @@
         "icp",
         "pmm"
       ],
-      "homepage": "https://mcp.thealliance.io/docs",
+      "homepage": "https://github.com/pmalliance/product-marketing-mcp#readme",
       "repository": "https://github.com/pmalliance/product-marketing-mcp",
       "author": {
         "name": "Product Marketing Alliance"
