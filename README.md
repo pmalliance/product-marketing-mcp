@@ -46,8 +46,7 @@ Available for Claude Desktop and claude.ai.
 
 The connector uses OAuth 2.0 with PKCE. Sign in with either:
 
-- your Alliance **Client ID** and **Client Secret**, from your Alliance account dashboard
-  (see <https://mcp.thealliance.io/docs#credentials>), or
+- your Alliance **Client ID** and **Client Secret**, from your Alliance account dashboard, or
 - **Log in with Google**, if you're a paid member.
 
 The server checks your membership before granting access, and your plan sets your usage
@@ -94,7 +93,6 @@ to or deletion of your data, contact hello@productmarketingalliance.com.
 
 ## Support
 
-- Docs and connection help: <https://mcp.thealliance.io/docs>
 - Help centre: <https://www.productmarketingalliance.com/help-centre/>
 - Email: hello@productmarketingalliance.com
 - Issues with the plugin itself: open an issue on this repo.

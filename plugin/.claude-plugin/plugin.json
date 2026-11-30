@@ -10,10 +10,10 @@
     "email": "hello@productmarketingalliance.com",
     "url": "https://www.productmarketingalliance.com"
   },
-  "homepage": "https://mcp.thealliance.io/docs",
+  "homepage": "https://github.com/pmalliance/product-marketing-mcp#readme",
   "repository": "https://github.com/pmalliance/product-marketing-mcp",
   "license": "MIT",
-  "documentationUrl": "https://mcp.thealliance.io/docs",
+  "documentationUrl": "https://github.com/pmalliance/product-marketing-mcp#readme",
   "supportUrl": "https://www.productmarketingalliance.com/help-centre/",
   "privacyPolicyUrl": "https://www.productmarketingalliance.com/privacypolicy/",
   "termsOfServiceUrl": "https://www.productmarketingalliance.com/terms-conditions/",
